@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Falling Objects Catcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🍎 Falling Objects Catcher 🎮</h1>
+  <button id="infoBtn" class="info-btn">ℹ️</button> <!-- Info Icon -->
+
+  <!-- Start Screen -->
+  <div id="startScreen">
+    <h2>Welcome to Falling Objects!</h2>
+    <button id="startGame">▶️ Start Game</button>
+  </div>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div id="scoreDisplay">Score: 0</div>
+    <div id="lives"></div>
+  </div>
+
+  <!-- Game Canvas -->
+  <canvas id="gameCanvas" class="hidden"></canvas>
+
+  <!-- Game Over screen -->
+  <div id="gameOver" class="hidden">
+    <h2>Game Over!</h2>
+    <p>Your Score: <span id="finalScore"></span></p>
+    <input type="text" id="playerName" placeholder="Enter name">
+    <button id="saveScore">Save Score</button>
+    <button id="replay">🔄 Replay</button>
+  </div>
+
+  <!-- Leaderboard -->
+  <div class="leaderboard-container">
+    <h2>🏆 Leaderboard</h2>
+    <ol id="leaderboard"></ol>
+    <div id="toast" class="toast hidden">✅ Score saved!</div>
+  </div>
+
+  <!-- Info Modal -->
+  <div id="infoModal" class="modal hidden">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2>📘 How to Play</h2>
+      <p>Move your basket left ⬅️ and right ➡️ using the arrow keys to catch falling objects.</p>
+      
+      <h3>🎯 Points System</h3>
+      <ul>
+        <li>🍎 Apple = +1 point</li>
+        <li>🎲 Dice = +2 points</li>
+        <li>💎 Gem = +3 points</li>
+      </ul>
+
+      <h3>⭐ Power-ups</h3>
+      <ul>
+        <li>🍀 Clover = Extra life ❤️</li>
+        <li>⚡ Lightning = Slows down fall speed</li>
+        <li>💰 Coin Bag = +5 bonus points</li>
+      </ul>
+
+      <h3>💣 Hazards</h3>
+      <ul>
+        <li>💣 Bomb = -1 life ❌</li>
+      </ul>
+
+      <h3>📈 Extra Features</h3>
+      <ul>
+        <li>Levels: objects fall faster as you score more.</li>
+        <li>Combos: catch multiple in a row → x2 multiplier.</li>
+        <li>Leaderboard: compete with others!</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
